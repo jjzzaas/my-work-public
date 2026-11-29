@@ -474,9 +474,12 @@
   "id": "1rdDXIFpmKhWbtQVDmYYbl7Pj0pEdG8co",
   "uploaded": "2026-11-07",
   "size": 1498668,
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(맑은 탕 클로즈업 — 대파 듬뿍·팽이·대추·산청목)",
-  "note": "갈비탕/우신탕 단정 금지, '맑은 국물'로"
+  "note": "갈비탕/우신탕 단정 금지, '맑은 국물'로",
+  "used_on": [
+   "2026-11-29"
+  ]
  },
  "20261107_195928.jpg": {
   "id": "1qL1FEbOEqvfrJniBouk3Q4foOnEFA_Rw",
@@ -940,9 +943,12 @@
   "id": "1DcM9bn_-WRCTeqKITyvtD72wulVolQXW",
   "uploaded": "2026-11-06",
   "size": 2752530,
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(우신찜으로 보임 — 갈비·대파·부추·마늘, 빨간 양념)",
-  "note": "재료가 우신찜과 일치. 메뉴명은 '찜'까지만 안전"
+  "note": "재료가 우신찜과 일치. 메뉴명은 '찜'까지만 안전",
+  "used_on": [
+   "2026-11-29"
+  ]
  },
  "20261106_140321.jpg": {
   "id": "1fDYIeX0vOew1MSQFND5ULWnNKdV02loZ",
@@ -1896,9 +1902,12 @@
  "20261128_180616.jpg": {
   "id": "1MihPgJMxowx9hRthhWoqkyuS3UGcLZYw",
   "uploaded": "2026-11-29",
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(찜용 볶음밥 준비 — 밥·야채믹스·김가루 + 우동 그릇)",
-  "note": "점주: 밥+야채믹스+김가루=찜용 볶음밥, 계란 있으면 죽(2026-11-29). 드라이브에 같은 사진 중복 업로드 있음"
+  "note": "점주: 밥+야채믹스+김가루=찜용 볶음밥, 계란 있으면 죽(2026-11-29). 드라이브에 같은 사진 중복 업로드 있음",
+  "used_on": [
+   "2026-11-29"
+  ]
  },
  "20261128_180618.jpg": {
   "id": "107_OIeyaB-fwGDS-38BYpJWnTRh2ZD4O",
@@ -1917,8 +1926,11 @@
  "20261128_180620.jpg": {
   "id": "1Lltu_EPsq9vu2KoBs_UJ0nvh4rxPZX97",
   "uploaded": "2026-11-29",
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(우동 면, 대파 — 두거리 로고 그릇)",
-  "note": "우동 사리로 보이나 메뉴명 단정 금지('우동'까지)"
+  "note": "우동 사리로 보이나 메뉴명 단정 금지('우동'까지)",
+  "used_on": [
+   "2026-11-29"
+  ]
  }
 }
