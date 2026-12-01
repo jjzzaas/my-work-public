@@ -653,8 +653,11 @@
   "id": "1fqoKwB1lfi88n5OQGt20qzEkQXZHaivp",
   "uploaded": "2026-11-07",
   "size": 2357135,
-  "status": "ok_unused",
-  "category": "food(전골 — 갈비·두부·새송이·느타리·팽이·목이, 끓기 전)"
+  "status": "used",
+  "category": "food(전골 — 갈비·두부·새송이·느타리·팽이·목이, 끓기 전)",
+  "used_on": [
+   "2026-12-01"
+  ]
  },
  "20261107_175320.jpg": {
   "id": "1gNrU7huAAjM66slespp7192Xy6AkX4ru",
@@ -1234,9 +1237,12 @@
   "id": "1Ploj0qW-mh0UuD-cKHcDvv-G0wW_2B-l",
   "uploaded": "2026-11-06",
   "size": 2306057,
-  "status": "ok_unused",
+  "status": "used",
   "category": "side(백김치, 두거리 로고 그릇 클로즈업)",
-  "note": "완제품 백김치 — '직접 담근' 금지"
+  "note": "완제품 백김치 — '직접 담근' 금지",
+  "used_on": [
+   "2026-12-01"
+  ]
  },
  "20261106_114254.jpg": {
   "id": "18pMYXjOeERiiTYcrPxIEC6mRKJUj7VZd",
@@ -1866,8 +1872,11 @@
   "id": "1Kiym945pPeA-6DKKZ_6LC3rzXhlCIc8J",
   "uploaded": "2026-11-20",
   "size": 3580935,
-  "status": "ok_unused",
-  "category": "equipment(1인 압력 솥밥 김, 오른쪽 아래 대파통)"
+  "status": "used",
+  "category": "equipment(1인 압력 솥밥 김, 오른쪽 아래 대파통)",
+  "used_on": [
+   "2026-12-01"
+  ]
  },
  "20261120_114122.jpg": {
   "id": "1hOsFtre-5QfPaKkbp_dZP770zvZwWK5u",
@@ -1932,5 +1941,21 @@
   "used_on": [
    "2026-11-29"
   ]
+ },
+ "20261129_193304.jpg": {
+  "id": "1Wgl0EhVQWjWHa6QIWg-3ZTFiY_RZIe-L",
+  "uploaded": "2026-11-29",
+  "category": "env(매장 밤 외관, 간판 불빛)",
+  "status": "used",
+  "used_on": [
+   "2026-12-01"
+  ]
+ },
+ "20261129_193205.jpg": {
+  "id": "1e7g_gcOiRwe_T3o26t6HhNJbEUtc2KR_",
+  "uploaded": "2026-11-29",
+  "category": "store(입구 간식 진열대 — 허니고구마칩 8,000원·명가누룽지 10,000원)",
+  "status": "pending",
+  "note": "판매 상품 홍보로 써도 되는지 점주 확인 필요"
  }
 }
