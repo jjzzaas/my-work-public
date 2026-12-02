@@ -468,7 +468,11 @@
   "id": "1cy93B3Vlk-eZ5gro22VULWPqXnK8iTAV",
   "uploaded": "2026-11-07",
   "size": 1641155,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food(얼큰 우신탕 뚝배기 클로즈업, 대추·산청목)",
+  "used_on": [
+   "2026-12-02"
+  ]
  },
  "20261107_195914.jpg": {
   "id": "1rdDXIFpmKhWbtQVDmYYbl7Pj0pEdG8co",
@@ -563,7 +567,8 @@
   "id": "1n6f59_2HsDIumdX7gWHcRZ4uzbArZFmd",
   "uploaded": "2026-11-07",
   "size": 2939859,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "food(얼큰 탕 + 맑은 탕 뚝배기, 화구 위)"
  },
  "20261107_181636.jpg": {
   "id": "1yeynh10vqyf5s4u1Gs8u8rmC35fGWdbS",
@@ -693,7 +698,12 @@
   "id": "1YS8FOAD2ofMgkV8xM282klrD8D21GXow",
   "uploaded": "2026-11-07",
   "size": 3256722,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food(죽 준비 — 밥·계란 노른자·대파·김가루)",
+  "note": "가운데 계란 있음 → 죽(점주 기준). 볶음밥 아님",
+  "used_on": [
+   "2026-12-02"
+  ]
  },
  "20261107_172641.jpg": {
   "id": "1gYWuUlpxx4bWrjY2lovXNrV4D4iVB_gA",
@@ -845,7 +855,11 @@
   "id": "1GQTEMt9PgqqLTm_ZR42UF4QmkajTc2n6",
   "uploaded": "2026-11-07",
   "size": 3618293,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "side(깍두기 초근접)",
+  "used_on": [
+   "2026-12-02"
+  ]
  },
  "20261107_173256.jpg": {
   "id": "1S8qGhcT-bJVjopGip0A-9fvcjIL2XX7s",
@@ -1045,7 +1059,11 @@
   "id": "1OXBYewcm5fhyBL78eUNSJRSspykPbvKQ",
   "uploaded": "2026-11-06",
   "size": 1442909,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food(맑은 탕 + 솥밥, 11/27 사용 사진과 비슷한 각도)",
+  "used_on": [
+   "2026-12-02"
+  ]
  },
  "20261106_122332.jpg": {
   "id": "1lDgdGYrDYbCD7BDdLx0GKrG8N7XicWgu",
@@ -1254,7 +1272,8 @@
   "id": "1TVFM231fzelxIPiWY5wdQDdhNaDJJdVF",
   "uploaded": "2026-11-06",
   "size": 1538648,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "side(백김치·깍두기 두 그릇)"
  },
  "20261106_114213.jpg": {
   "id": "1m2WTiPKZ5_ELiEIntIulu5mAgRUMzLeo",
