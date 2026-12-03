@@ -567,8 +567,11 @@
   "id": "1n6f59_2HsDIumdX7gWHcRZ4uzbArZFmd",
   "uploaded": "2026-11-07",
   "size": 2939859,
-  "status": "ok_unused",
-  "category": "food(얼큰 탕 + 맑은 탕 뚝배기, 화구 위)"
+  "status": "used",
+  "category": "food(얼큰 탕 + 맑은 탕 뚝배기, 화구 위)",
+  "used_on": [
+   "2026-12-03"
+  ]
  },
  "20261107_181636.jpg": {
   "id": "1yeynh10vqyf5s4u1Gs8u8rmC35fGWdbS",
@@ -1181,9 +1184,12 @@
   "id": "15DDZNlPHO9m6GPne1-T744_ENA2KZMkn",
   "uploaded": "2026-11-06",
   "size": 2464890,
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(전골 준비 — 갈비·양지·두부·버섯·대추·산청목)",
-  "note": "특전골로 보이나 메뉴명 단정 금지"
+  "note": "특전골로 보이나 메뉴명 단정 금지",
+  "used_on": [
+   "2026-12-03"
+  ]
  },
  "20261106_115558.jpg": {
   "id": "1ZofqYWxzhSq7-j7Hkhy5xjUHkewyj9es",
@@ -1272,8 +1278,11 @@
   "id": "1TVFM231fzelxIPiWY5wdQDdhNaDJJdVF",
   "uploaded": "2026-11-06",
   "size": 1538648,
-  "status": "ok_unused",
-  "category": "side(백김치·깍두기 두 그릇)"
+  "status": "used",
+  "category": "side(백김치·깍두기 두 그릇)",
+  "used_on": [
+   "2026-12-03"
+  ]
  },
  "20261106_114213.jpg": {
   "id": "1m2WTiPKZ5_ELiEIntIulu5mAgRUMzLeo",
@@ -1619,8 +1628,11 @@
   "id": "15RjUZCPsU22B9vFrrW2iXUt7T2Gs6Zy4",
   "uploaded": "2026-11-11",
   "size": 2254209,
-  "status": "ok_unused",
-  "category": "side/sauce(찜양념 통, 라벨)"
+  "status": "used",
+  "category": "side/sauce(찜양념 통, 라벨)",
+  "used_on": [
+   "2026-12-03"
+  ]
  },
  "20261111_184127.jpg": {
   "id": "15Gsdy_KtB__upVJyiyJV0SEg_XbHX-xs",
