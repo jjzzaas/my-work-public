@@ -1239,13 +1239,21 @@
   "id": "1VV09UUH9NodnIITfnv4ulfdOw_7OOMcp",
   "uploaded": "2026-11-06",
   "size": 2776267,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/jeongol(갈비·양지·두부·버섯 전골, 끓이기 전)",
+  "used_on": [
+   "2026-12-05"
+  ]
  },
  "20261106_114253.jpg": {
   "id": "1c3zEMIzLxWGkwkzgFu2jzWLwq-kRdZcU",
   "uploaded": "2026-11-06",
   "size": 2530649,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/rice(찰솥밥+뚝배기)",
+  "used_on": [
+   "2026-12-05"
+  ]
  },
  "20261106_114313.jpg": {
   "id": "1mHRjZPatnsHVq3WV_ib0-WUjdGu0ITXB",
@@ -1257,13 +1265,18 @@
   "id": "1_g6t7o5BMxwG5KPdJoaWb7hIl35vqbja",
   "uploaded": "2026-11-06",
   "size": 1359666,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/ttukbaegi(끓는 뚝배기 클로즈업)",
+  "used_on": [
+   "2026-12-05"
+  ]
  },
  "20261106_114342.jpg": {
   "id": "1tC7jbyL_s4CvkSXuQB_cYkDsRIUdOTnQ",
   "uploaded": "2026-11-06",
   "size": 1589731,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "side(김치 반찬 클로즈업, 로고 접시)"
  },
  "20261106_114310.jpg": {
   "id": "1xieD0GQVTmZsI2vQyRkFJ7IIOHBrymAF",
@@ -1302,13 +1315,18 @@
   "id": "1m2WTiPKZ5_ELiEIntIulu5mAgRUMzLeo",
   "uploaded": "2026-11-06",
   "size": 2511698,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/ttukbaegi(뚝배기+백김치+김치 반찬)",
+  "used_on": [
+   "2026-12-05"
+  ]
  },
  "20261106_114228.jpg": {
   "id": "1axrRPPTbCB8tP-aHmfV5_PNydtc4X4kX",
   "uploaded": "2026-11-06",
   "size": 1471945,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "side(백김치 클로즈업, 로고 접시)"
  },
  "20261106_114218.jpg": {
   "id": "1vOq5cvV_dfuRCq4GlS-Heyp8OTglDWXJ",
