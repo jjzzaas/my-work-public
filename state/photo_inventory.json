@@ -1185,7 +1185,8 @@
   "id": "1jDLVgF0tIbDL7dNVoAcyZwVlGlHKaqlw",
   "uploaded": "2026-11-06",
   "size": 2229744,
-  "status": "unreviewed"
+  "status": "skip",
+  "category": "food/jeongol(흔들림)"
  },
  "20261106_115602.jpg": {
   "id": "101G_nLUy6jAog2_aqhyiULEGXPSXBzJW",
@@ -1208,7 +1209,8 @@
   "id": "1ZofqYWxzhSq7-j7Hkhy5xjUHkewyj9es",
   "uploaded": "2026-11-06",
   "size": 2839327,
-  "status": "unreviewed"
+  "status": "dup",
+  "category": "food/jeongol(전골 끓이기 전, 115548과 거의 같음)"
  },
  "20261106_115553.jpg": {
   "id": "1-CBg1DbIT7KpHyBoeO26kHLHDZIL6pev",
@@ -1282,7 +1284,8 @@
   "id": "1xieD0GQVTmZsI2vQyRkFJ7IIOHBrymAF",
   "uploaded": "2026-11-06",
   "size": 1521880,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "food/ttukbaegi(끓는 뚝배기, 김 보임)"
  },
  "20261106_114336.jpg": {
   "id": "1Ploj0qW-mh0UuD-cKHcDvv-G0wW_2B-l",
@@ -1338,7 +1341,11 @@
   "id": "1TSRZUosYqbfma3uqGkKlJ5Dkvzfi5nxG",
   "uploaded": "2026-11-06",
   "size": 2331366,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "side(깍두기 클로즈업)",
+  "used_on": [
+   "2026-12-06"
+  ]
  },
  "20261105_174428.jpg": {
   "id": "1DZO1YgxtnzmLk_Dvt8r3jUJG7K0w6QoZ",
@@ -1852,9 +1859,12 @@
   "id": "1-BN-iCN8AwitwAoyuRjkCJnWEd4gyogm",
   "uploaded": "2026-11-13",
   "size": 2736341,
-  "status": "ok_unused",
+  "status": "used",
   "note": "사용 가능(점주 확인 2026-11-14) — 날이 추워지면 3년째 하는 미역국 선물. 남은 육수를 버리지 않고 미역국을 끓여 손님께 드림. 무조건 드리는 게 아님 → '모든 손님께', '드립니다'처럼 약속하는 표현 금지. 예: '육수가 남는 날엔 미역국을 끓여 선물로', '추운 날의 작은 선물'",
-  "category": "food/gift(미역국 선물)"
+  "category": "food/gift(미역국 선물)",
+  "used_on": [
+   "2026-12-06"
+  ]
  },
  "20261112_141819.jpg": {
   "id": "1CiNCSI6wDL2dQmpG6UM0zn636bIHKmSa",
@@ -1904,7 +1914,8 @@
   "status": "used",
   "category": "kitchen/ingredient(고사리)",
   "used_on": [
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ]
  },
  "20261115_170550.jpg": {
@@ -1991,9 +2002,12 @@
  "20261128_180618(0).jpg": {
   "id": "1gk8dWjNLUOqnsRyfyJm7hsUUZ5Ih8bvB",
   "uploaded": "2026-11-29",
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(찜용 볶음밥 준비 클로즈업)",
-  "note": "점주: 밥+야채믹스+김가루=찜용 볶음밥, 계란 있으면 죽(2026-11-29). 드라이브에 같은 사진 중복 업로드 있음"
+  "note": "점주: 밥+야채믹스+김가루=찜용 볶음밥, 계란 있으면 죽(2026-11-29). 드라이브에 같은 사진 중복 업로드 있음",
+  "used_on": [
+   "2026-12-06"
+  ]
  },
  "20261128_180620.jpg": {
   "id": "1Lltu_EPsq9vu2KoBs_UJ0nvh4rxPZX97",
