@@ -1113,7 +1113,8 @@
   "id": "1bQZ6ZkZ1NcQu73VFvuKU8_aFqOllopmG",
   "uploaded": "2026-11-06",
   "size": 2094801,
-  "status": "unreviewed"
+  "status": "skip",
+  "category": "food/galbitang(맑은 탕+솥밥, 흐림)"
  },
  "20261106_121110.jpg": {
   "id": "1r1OHmkmvKb7vtcXkfeQCLCbqSNKAhs-l",
@@ -1128,13 +1129,18 @@
   "id": "1TGkNXZRnKb34FUcPGE4gNQl9XKh77iMz",
   "uploaded": "2026-11-06",
   "size": 3430616,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/jjim(매운 찜+솥밥 2)",
+  "used_on": [
+   "2026-12-08"
+  ]
  },
  "20261106_121050.jpg": {
   "id": "1vjenO43YJB0FpowzZBl25mUVAd_K9tTO",
   "uploaded": "2026-11-06",
   "size": 3785426,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "food/jjim(매운 찜 전체, 팬)"
  },
  "20261106_121117.jpg": {
   "id": "1B9gOSOg-4Fv6Xtqyq3ZlB5Aq2kSk63vs",
@@ -1146,7 +1152,11 @@
   "id": "12Krd4GI2LJREXi8i9xrYf7Yf63ggY6ck",
   "uploaded": "2026-11-06",
   "size": 2786381,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/jjim(매운 찜 클로즈업)",
+  "used_on": [
+   "2026-12-08"
+  ]
  },
  "20261106_121045.jpg": {
   "id": "13WgpY8FixbdwrVY4QN8bPfuP1gkTfbY8",
@@ -1284,8 +1294,11 @@
   "id": "1xieD0GQVTmZsI2vQyRkFJ7IIOHBrymAF",
   "uploaded": "2026-11-06",
   "size": 1521880,
-  "status": "ok_unused",
-  "category": "food/ttukbaegi(끓는 뚝배기, 김 보임)"
+  "status": "used",
+  "category": "food/ttukbaegi(끓는 뚝배기, 김 보임)",
+  "used_on": [
+   "2026-12-08"
+  ]
  },
  "20261106_114336.jpg": {
   "id": "1Ploj0qW-mh0UuD-cKHcDvv-G0wW_2B-l",
@@ -1388,9 +1401,12 @@
   "id": "1deJBvpGQzq9jNnvbV_-K0oOGq9CVayHM",
   "uploaded": "2026-11-04",
   "size": 765515,
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(전골 위 샤브 고기)",
-  "note": "당근 보임(2026-11-21 확인) — 사용 안 함 / 당근 사진 사용 허용(점주 2026-11-28) — 문구에 당근 언급 금지"
+  "note": "당근 보임(2026-11-21 확인) — 사용 안 함 / 당근 사진 사용 허용(점주 2026-11-28) — 문구에 당근 언급 금지",
+  "used_on": [
+   "2026-12-08"
+  ]
  },
  "1716016026487.jpg": {
   "id": "1FiVWNR-B2EPgBfqemPnKBmdrMsyGigsz",
