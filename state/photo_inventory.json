@@ -679,7 +679,11 @@
   "id": "1gNrU7huAAjM66slespp7192Xy6AkX4ru",
   "uploaded": "2026-11-07",
   "size": 2277036,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/jeongol(고기·두부·버섯 전골, 끓이기 전)",
+  "used_on": [
+   "2026-12-09"
+  ]
  },
  "20261107_173015.jpg": {
   "id": "1Oj8GWC9HJvqVejYbSzLTOxCo6Lryd2Yq",
@@ -755,7 +759,11 @@
   "id": "1WsLMIhHHK2rbBf38BOUIiC1V9EzhzgaV",
   "uploaded": "2026-11-07",
   "size": 4656950,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "store(테이블 세팅, 로고 물티슈·컵)",
+  "used_on": [
+   "2026-12-09"
+  ]
  },
  "20261107_172756.jpg": {
   "id": "1gmj3I9pp4LEmTCi3skrqMhszPHWG0gFs",
@@ -805,7 +813,12 @@
   "id": "1HpwP8RpF0Cy15twjOkP5W137PvZBXgIg",
   "uploaded": "2026-11-07",
   "size": 3547605,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "store(벽 메뉴판·'바로 한 찰솥밥' 문구·원산지표)",
+  "note": "막걸리 광고판 아래쪽 — 오른쪽 위 문구 부분만 확대해서 쓸 것(술 노출 금지)",
+  "used_on": [
+   "2026-12-09"
+  ]
  },
  "20261107_172906.jpg": {
   "id": "1rHIE18KpRHsGgTe7Gi-rdGdVYuGrfVGb",
@@ -841,7 +854,9 @@
   "id": "1Cx7YbeBmQAWEYsyZvweAXkypy6rTwbGN",
   "uploaded": "2026-11-07",
   "size": 3375054,
-  "status": "unreviewed"
+  "status": "hold",
+  "category": "store(벽 포스터: 메뉴 소개·짜글이 안내)",
+  "note": "'소주 10병' 문구·막걸리 광고 보임 → 아래 짜글이 띠만 확대하거나 쓰지 않음"
  },
  "20261107_173044.jpg": {
   "id": "1DzKci-LGkyGTN4TqSiIvgkgErd6zDUKW",
@@ -970,7 +985,8 @@
   "id": "1XIVbyWYy-I_x-kjYVuOB2bsghzjuUNXG",
   "uploaded": "2026-11-06",
   "size": 3228556,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "food/jjim(매운 찜 전체, 위에서)"
  },
  "20261106_140326.jpg": {
   "id": "1DcM9bn_-WRCTeqKITyvtD72wulVolQXW",
@@ -1036,7 +1052,11 @@
   "id": "19sm4kwZQy14i8yr5B8jZ6koKwO25Lcy-",
   "uploaded": "2026-11-06",
   "size": 3344150,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/tang(맑은 탕 불 위에서 끓음, 김)",
+  "used_on": [
+   "2026-12-09"
+  ]
  },
  "20261106_123905.jpg": {
   "id": "1aUr7o-lfOyaax7ZmOzuzvM8CulYD4Cre",
