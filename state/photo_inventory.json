@@ -521,8 +521,9 @@
   "id": "1thHDjaCxu7J_jtGLXteAVim-PrgBofWv",
   "uploaded": "2026-11-07",
   "size": 3778512,
-  "status": "skip",
-  "category": "pos(POS 화면)"
+  "status": "ok_unused",
+  "category": "store/pos(POS 주문 화면, 바쁜 저녁)",
+  "note": "점주 허용 2026-12-10 — 가리지 않음, \"찾아주셔서 감사\" 문구"
  },
  "20261107_185902.jpg": {
   "id": "18J4jHAI9Nvbiupxsw6t2UwCOLtAMZY11",
@@ -562,8 +563,9 @@
   "id": "1vhDvqkUMnF15fTyrA3ltRaVWjGr0FchB",
   "uploaded": "2026-11-07",
   "size": 3835864,
-  "status": "skip",
-  "category": "pos(POS 화면)"
+  "status": "ok_unused",
+  "category": "store/pos(POS 주문 화면, 바쁜 저녁)",
+  "note": "점주 허용 2026-12-10 — 가리지 않음, \"찾아주셔서 감사\" 문구"
  },
  "20261107_184800.jpg": {
   "id": "11GKn7Zr7T9PD-MDab7qEQhnGHHXPePAy",
@@ -613,8 +615,9 @@
   "id": "16tUBG9_YufTlxZMkGc2_EtF0GQIgVbrE",
   "uploaded": "2026-11-07",
   "size": 5041463,
-  "status": "skip",
-  "category": "pos(POS 화면)"
+  "status": "ok_unused",
+  "category": "store/pos(POS 주문 화면, 바쁜 저녁)",
+  "note": "점주 허용 2026-12-10 — 가리지 않음, \"찾아주셔서 감사\" 문구"
  },
  "20261107_184545.jpg": {
   "id": "1ieiP09UOhj_5Uo182VsqBYTLo5a2LeZ6",
