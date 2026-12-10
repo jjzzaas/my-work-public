@@ -251,7 +251,11 @@
   "id": "1E_7iBcOSKFaC6NgzARFC5TlPar4yR-oG",
   "uploaded": "2026-11-08",
   "size": 3320412,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen(얼큰 뚝배기 3개 불 위)",
+  "used_on": [
+   "2026-12-10"
+  ]
  },
  "20261108_120044.jpg": {
   "id": "1V_YNT0eqXgxSgpeQJs8tRwr67zl0TSdP",
@@ -444,7 +448,11 @@
   "id": "1zMzTXrQp_ngwITl0enMroZzDN1fiROy-",
   "uploaded": "2026-11-07",
   "size": 3108683,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen/prep(버섯 담은 뚝배기들)",
+  "used_on": [
+   "2026-12-10"
+  ]
  },
  "20261107_202958.jpg": {
   "id": "1HHpUHwbhO9kait-iZXsbB6oxk5Un8vWX",
@@ -513,7 +521,8 @@
   "id": "1thHDjaCxu7J_jtGLXteAVim-PrgBofWv",
   "uploaded": "2026-11-07",
   "size": 3778512,
-  "status": "unreviewed"
+  "status": "skip",
+  "category": "pos(POS 화면)"
  },
  "20261107_185902.jpg": {
   "id": "18J4jHAI9Nvbiupxsw6t2UwCOLtAMZY11",
@@ -553,7 +562,8 @@
   "id": "1vhDvqkUMnF15fTyrA3ltRaVWjGr0FchB",
   "uploaded": "2026-11-07",
   "size": 3835864,
-  "status": "unreviewed"
+  "status": "skip",
+  "category": "pos(POS 화면)"
  },
  "20261107_184800.jpg": {
   "id": "11GKn7Zr7T9PD-MDab7qEQhnGHHXPePAy",
@@ -593,13 +603,18 @@
   "id": "18m7osKvKQWjN7AwlE-rVccAwvyzla7YY",
   "uploaded": "2026-11-07",
   "size": 3146470,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen(얼큰·맑은 뚝배기 불 위)",
+  "used_on": [
+   "2026-12-10"
+  ]
  },
  "20261107_184453.jpg": {
   "id": "16tUBG9_YufTlxZMkGc2_EtF0GQIgVbrE",
   "uploaded": "2026-11-07",
   "size": 5041463,
-  "status": "unreviewed"
+  "status": "skip",
+  "category": "pos(POS 화면)"
  },
  "20261107_184545.jpg": {
   "id": "1ieiP09UOhj_5Uo182VsqBYTLo5a2LeZ6",
@@ -1361,8 +1376,11 @@
   "id": "1axrRPPTbCB8tP-aHmfV5_PNydtc4X4kX",
   "uploaded": "2026-11-06",
   "size": 1471945,
-  "status": "ok_unused",
-  "category": "side(백김치 클로즈업, 로고 접시)"
+  "status": "used",
+  "category": "side(백김치 클로즈업, 로고 접시)",
+  "used_on": [
+   "2026-12-10"
+  ]
  },
  "20261106_114218.jpg": {
   "id": "1vOq5cvV_dfuRCq4GlS-Heyp8OTglDWXJ",
