@@ -207,7 +207,8 @@
   "id": "1snmG5az7TFHN2l56kmHXAPEZBAC_N8l1",
   "uploaded": "2026-11-08",
   "size": 2804946,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "kitchen/prep(버섯 담은 뚝배기 줄줄이)"
  },
  "20261108_184759.jpg": {
   "id": "1Qo9J2tE4CjAZvskAZZK-D5Rwglf0rPOi",
@@ -261,7 +262,11 @@
   "id": "1V_YNT0eqXgxSgpeQJs8tRwr67zl0TSdP",
   "uploaded": "2026-11-08",
   "size": 2944247,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/tang(맑은 탕+밥, 로고 그릇)",
+  "used_on": [
+   "2026-12-11"
+  ]
  },
  "20261108_120046.jpg": {
   "id": "1boC3qK962mERXDy-qck7B66_TXayb9W9",
@@ -356,7 +361,11 @@
   "id": "1olEGEUsicvh4pLjd_Dqtlr_f9Qco0nQO",
   "uploaded": "2026-11-08",
   "size": 2856231,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen/prep(우동 사리·초록 채소)",
+  "used_on": [
+   "2026-12-11"
+  ]
  },
  "20261108_115550.jpg": {
   "id": "1RTrOST1J-GDO_EnDXjCMt7tQGqMthZAA",
@@ -436,7 +445,11 @@
   "id": "1QCe_poX3RaApJX29mNau1z9azntoShiV",
   "uploaded": "2026-11-08",
   "size": 3372456,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen(버섯 뚝배기 3+맑은 탕 불 위)",
+  "used_on": [
+   "2026-12-11"
+  ]
  },
  "20230402_103150_IMG_2020.HEIC": {
   "id": "1YSuiT3NKPAJQ39VAADDHHfCqwJn42si1",
@@ -563,9 +576,12 @@
   "id": "1vhDvqkUMnF15fTyrA3ltRaVWjGr0FchB",
   "uploaded": "2026-11-07",
   "size": 3835864,
-  "status": "ok_unused",
-  "category": "store/pos(POS 주문 화면, 바쁜 저녁)",
-  "note": "점주 허용 2026-12-10 — 가리지 않음, \"찾아주셔서 감사\" 문구"
+  "status": "used",
+  "category": "store/pos(POS 주문 화면+홀)",
+  "note": "점주 허용 2026-12-10 — 가리지 않음, \"찾아주셔서 감사\" 문구",
+  "used_on": [
+   "2026-12-11"
+  ]
  },
  "20261107_184800.jpg": {
   "id": "11GKn7Zr7T9PD-MDab7qEQhnGHHXPePAy",
