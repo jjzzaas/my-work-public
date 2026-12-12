@@ -349,7 +349,11 @@
   "id": "1zOrvY5aKmjLl0GcR5TUfWuRi50YCAORn",
   "uploaded": "2026-11-08",
   "size": 3141341,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "equipment(압력 솥밥 김 빼는 중)",
+  "used_on": [
+   "2026-12-12"
+  ]
  },
  "20261108_115601.jpg": {
   "id": "1qfL32FrUk3nlSCKEC6LWlnyGIBx_606s",
@@ -386,7 +390,11 @@
   "id": "1J46783Ia9Nm1usxdo0mFsBZK-ZJcoFwf",
   "uploaded": "2026-11-08",
   "size": 3017630,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen(맑은 탕+얼큰 뚝배기 불 위, 김)",
+  "used_on": [
+   "2026-12-12"
+  ]
  },
  "20261108_115553.jpg": {
   "id": "1r0bW5lncPdjButnysZdM2SJlisvyghU9",
@@ -409,7 +417,8 @@
   "id": "1TELp2uuDEIiz9YVbXvhUWYp8xroiMrnS",
   "uploaded": "2026-11-08",
   "size": 3067886,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "kitchen(얼큰 뚝배기 3+맑은 탕 불 위)"
  },
  "20261108_115250.jpg": {
   "id": "1GxS9Riz8gheMw0Yta0bp3WyF2nOfH3OA",
@@ -1820,8 +1829,11 @@
   "id": "1ppsilWkbnFMd01u_y3DC8yxkFeSd7dwg",
   "uploaded": "2026-11-12",
   "size": 4063452,
-  "status": "ok_unused",
-  "category": "kitchen/boricha(볶은 보리, 볶음솥 안)"
+  "status": "used",
+  "category": "kitchen/boricha(볶은 보리, 볶음솥 안)",
+  "used_on": [
+   "2026-12-12"
+  ]
  },
  "20261112_102440.jpg": {
   "id": "1ivfwR_My4v4_n04HZb78Zq4bUUfytSke",
@@ -1891,9 +1903,12 @@
   "id": "1fDYlR3KQPnYcC8csPUelPvSB512keBSU",
   "uploaded": "2026-11-13",
   "size": 3695978,
-  "status": "ok_unused",
+  "status": "used",
   "note": "사용 가능(점주 확인 2026-11-14) — 오징어젓갈. 두거리만의 비법으로 새로 양념, 손님들에게 인기 많음. 멘트 방향: '두거리 비법 양념 오징어젓갈', '청양고추 듬뿍, 인기 오징어젓갈'. 판매·무료 제공 여부는 확인 안 됨 → 쓰지 않음",
-  "category": "side(오징어젓갈)"
+  "category": "side(오징어젓갈)",
+  "used_on": [
+   "2026-12-12"
+  ]
  },
  "20261112_184128.jpg": {
   "id": "1yTQr3CFQ3IIxJ_bECmpuahoFaVf5BdT2",
