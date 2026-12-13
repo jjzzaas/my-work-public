@@ -169,7 +169,12 @@
   "id": "1pIldFCK3IQGJ8FsUWcyGecPeZSCXIYCT",
   "uploaded": "2026-11-11",
   "size": 1336076,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "store/pos(POS 점심 화면)",
+  "note": "위쪽에 직원·손님 머리 보임 — 화면 아래쪽만 확대(c y 0.43, z 1.3)",
+  "used_on": [
+   "2026-12-13"
+  ]
  },
  "20261110_115741.jpg": {
   "id": "1Eue5EmW9lCErnmh_5vJsCD9OuMjquswC",
@@ -192,7 +197,11 @@
   "id": "17eOF_5lkYPXUSAaEl5PDUZ_qW8gFG25C",
   "uploaded": "2026-11-11",
   "size": 3255207,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen(버섯 뚝배기 6개 불 위)",
+  "used_on": [
+   "2026-12-13"
+  ]
  },
  "20261108_184746.jpg": {
   "id": "1CkT2NGqaQu4GHMIYk46LbzeND2PXKDau",
@@ -240,7 +249,8 @@
   "id": "1ly4J6CpVjLUNz9_JBI7iRXjRdqPS0zMo",
   "uploaded": "2026-11-08",
   "size": 3289065,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "kitchen(얼큰 뚝배기 3 줄지어 불 위)"
  },
  "20261108_182509.jpg": {
   "id": "1AyPNg7J40vsv3B8sNB2-hH4RMfLJ_XoM",
@@ -294,7 +304,11 @@
   "id": "1bNETt6Krursb8JiWT65Zt5rc-ZplQN7Q",
   "uploaded": "2026-11-08",
   "size": 3591968,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/jeongol(맑은 육수 고기·팽이, 끓는 중)",
+  "used_on": [
+   "2026-12-13"
+  ]
  },
  "20261108_115906.jpg": {
   "id": "1Gpevdb1ted6bHFdTUEto6gtfjQ_nBoTV",
@@ -1883,9 +1897,12 @@
   "id": "1LY7GGyagfS11kBg_mVrqyKzDCqT2ZaL4",
   "uploaded": "2026-11-13",
   "size": 2765894,
-  "status": "ok_unused",
+  "status": "used",
   "note": "사용 가능(점주 확인 2026-11-14) — 포장용 용기(택배 아님). 멘트 방향: '한 그릇씩 정성껏 포장', '포장도 됩니다'. '택배'라고 쓰지 않음 / 뒤에 POS 화면 보임 — 아래쪽만 확대해서 쓸 것",
-  "category": "store/pack(포장 용기)"
+  "category": "store/pack(포장 용기)",
+  "used_on": [
+   "2026-12-13"
+  ]
  },
  "20261112_175758.jpg": {
   "id": "1UKrcmV17RMbu_3lwcOh7gQ5dnOWS9w_D",
