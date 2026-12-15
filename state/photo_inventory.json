@@ -58,7 +58,11 @@
   "id": "1rnaNR2pSKTHif8PA6c3xuVGBiPbYucGr",
   "uploaded": "2026-11-11",
   "size": 3106269,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen/prep(버섯 뚝배기 여럿)",
+  "used_on": [
+   "2026-12-15"
+  ]
  },
  "20261111_102529.jpg": {
   "id": "1_W5tY5b9wZmxULH6EiWxeArPLI4C91WG",
@@ -81,7 +85,12 @@
   "id": "17fnyyn-3xuxMdWs4hoBQoqRjjmXbtCln",
   "uploaded": "2026-11-11",
   "size": 3356094,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "store/selfbar(셀프바: 백김치·깍두기·젓갈 + '반찬은 드실만큼만' 안내)",
+  "note": "위쪽 정수기 광고판 — 아래 반찬통 위주로 확대",
+  "used_on": [
+   "2026-12-15"
+  ]
  },
  "20261111_102544.jpg": {
   "id": "13G15zWcHURcO8bWdjMayavgifl6iZES7",
@@ -149,7 +158,11 @@
   "id": "1iebayzl5AV-Tv6PGQgHs428DjTL1rew1",
   "uploaded": "2026-11-11",
   "size": 1538694,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/tang(맑은 탕 뚝배기 불 위)",
+  "used_on": [
+   "2026-12-15"
+  ]
  },
  "20261110_120343.jpg": {
   "id": "1AkundWfh2XGjXQzx3FGYjclGRI0BLIpt",
@@ -180,7 +193,8 @@
   "id": "1Eue5EmW9lCErnmh_5vJsCD9OuMjquswC",
   "uploaded": "2026-11-11",
   "size": 1180766,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "store/pos(POS 점심 화면, 9/23)"
  },
  "20261110_115659.jpg": {
   "id": "1N_pgro8uNNcEGLtelKweAVAJL_oKZIne",
@@ -1042,8 +1056,11 @@
   "id": "1XIVbyWYy-I_x-kjYVuOB2bsghzjuUNXG",
   "uploaded": "2026-11-06",
   "size": 3228556,
-  "status": "ok_unused",
-  "category": "food/jjim(매운 찜 전체, 위에서)"
+  "status": "used",
+  "category": "food/jjim(매운 찜 전체, 위에서)",
+  "used_on": [
+   "2026-12-15"
+  ]
  },
  "20261106_140326.jpg": {
   "id": "1DcM9bn_-WRCTeqKITyvtD72wulVolQXW",
@@ -1873,7 +1890,8 @@
   "id": "1_3ItDS6u-k1Q6eY8N3XTKq1eXsq3Jeip",
   "uploaded": "2026-11-12",
   "size": 3217624,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "kitchen/boricha(볶기 전 보리, 계량컵)"
  },
  "20261112_102458.jpg": {
   "id": "1cAjblmgQ9qjLBEf88CJiKIl_Ht-jIvvr",
