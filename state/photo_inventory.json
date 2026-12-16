@@ -21,7 +21,8 @@
   "id": "1ayRqFgSdfWyG9xvROoW_MQevhMjdJgwL",
   "uploaded": "2026-11-11",
   "size": 2748790,
-  "status": "unreviewed"
+  "status": "dup",
+  "category": "kitchen/prep(버섯 뚝배기 클로즈업)"
  },
  "20261111_103918.jpg": {
   "id": "1Ufj1BnbYxj0X1Pz9qFobuRa3YMWUYo0p",
@@ -52,7 +53,9 @@
   "id": "1WLjJ_1ClyLf5aCSKZ44wX89eX550vOhB",
   "uploaded": "2026-11-11",
   "size": 2891441,
-  "status": "unreviewed"
+  "status": "hold",
+  "category": "store(치실·치간칫솔·이쑤시개 + '아동을 살리는 가게' 표지판)",
+  "note": "'아동을 살리는 가게'(세이브더칠드런 로고) — 참여 내용 점주 확인 전 문구 사용 금지"
  },
  "20261111_103406.jpg": {
   "id": "1rnaNR2pSKTHif8PA6c3xuVGBiPbYucGr",
@@ -263,8 +266,11 @@
   "id": "1ly4J6CpVjLUNz9_JBI7iRXjRdqPS0zMo",
   "uploaded": "2026-11-08",
   "size": 3289065,
-  "status": "ok_unused",
-  "category": "kitchen(얼큰 뚝배기 3 줄지어 불 위)"
+  "status": "used",
+  "category": "kitchen(얼큰 뚝배기 3 줄지어 불 위)",
+  "used_on": [
+   "2026-12-16"
+  ]
  },
  "20261108_182509.jpg": {
   "id": "1AyPNg7J40vsv3B8sNB2-hH4RMfLJ_XoM",
@@ -445,8 +451,11 @@
   "id": "1TELp2uuDEIiz9YVbXvhUWYp8xroiMrnS",
   "uploaded": "2026-11-08",
   "size": 3067886,
-  "status": "ok_unused",
-  "category": "kitchen(얼큰 뚝배기 3+맑은 탕 불 위)"
+  "status": "used",
+  "category": "kitchen(얼큰 뚝배기 3+맑은 탕 불 위)",
+  "used_on": [
+   "2026-12-16"
+  ]
  },
  "20261108_115250.jpg": {
   "id": "1GxS9Riz8gheMw0Yta0bp3WyF2nOfH3OA",
@@ -1022,7 +1031,9 @@
   "id": "1dSV-jIuQ-7gmSEnivYvKUrcD4j9AO5R1",
   "uploaded": "2026-11-06",
   "size": 2565452,
-  "status": "unreviewed"
+  "status": "skip",
+  "category": "ai_image(전국 택배 홍보 이미지 — AI 생성)",
+  "note": "AI 생성 이미지 → 사용 금지"
  },
  "20251128_145346.jpg": {
   "id": "1DiJK517aW-R8WkDj1wPAEuBjCKJ-LiQP",
@@ -1890,14 +1901,21 @@
   "id": "1_3ItDS6u-k1Q6eY8N3XTKq1eXsq3Jeip",
   "uploaded": "2026-11-12",
   "size": 3217624,
-  "status": "ok_unused",
-  "category": "kitchen/boricha(볶기 전 보리, 계량컵)"
+  "status": "used",
+  "category": "kitchen/boricha(볶기 전 보리, 계량컵)",
+  "used_on": [
+   "2026-12-16"
+  ]
  },
  "20261112_102458.jpg": {
   "id": "1cAjblmgQ9qjLBEf88CJiKIl_Ht-jIvvr",
   "uploaded": "2026-11-12",
   "size": 3287437,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "store/boricha(볶은보리 판매 진열 500g 5,000원)",
+  "used_on": [
+   "2026-12-16"
+  ]
  },
  "20261112_141814.jpg": {
   "id": "1pGzfypMio-X9fwJa0yyGJzn0uxA_4auI",
