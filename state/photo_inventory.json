@@ -53,9 +53,12 @@
   "id": "1WLjJ_1ClyLf5aCSKZ44wX89eX550vOhB",
   "uploaded": "2026-11-11",
   "size": 2891441,
-  "status": "ok_unused",
+  "status": "used",
   "category": "store(치실·치간칫솔·이쑤시개 + '아동을 살리는 가게' 표지판)",
-  "note": "점주 확인 2026-12-16: 세이브더칠드런 기부 팻말, 소개해도 됨. 문구 예: \"세이브더칠드런 '아동을 살리는 가게'에 함께하고 있어요\" — 기부 금액·방식은 지어내지 않음"
+  "note": "점주 확인 2026-12-16: 세이브더칠드런 기부 팻말, 소개해도 됨. 문구 예: \"세이브더칠드런 '아동을 살리는 가게'에 함께하고 있어요\" — 기부 금액·방식은 지어내지 않음",
+  "used_on": [
+   "2026-12-17"
+  ]
  },
  "20261111_103406.jpg": {
   "id": "1rnaNR2pSKTHif8PA6c3xuVGBiPbYucGr",
@@ -196,8 +199,11 @@
   "id": "1Eue5EmW9lCErnmh_5vJsCD9OuMjquswC",
   "uploaded": "2026-11-11",
   "size": 1180766,
-  "status": "ok_unused",
-  "category": "store/pos(POS 점심 화면, 9/23)"
+  "status": "used",
+  "category": "store/pos(POS 점심 화면, 9/23)",
+  "used_on": [
+   "2026-12-17"
+  ]
  },
  "20261110_115659.jpg": {
   "id": "1N_pgro8uNNcEGLtelKweAVAJL_oKZIne",
@@ -1531,8 +1537,11 @@
   "id": "1VOjlaMFAmv80Oc35m53KEy5gIkJa_Ta0",
   "uploaded": "2026-11-04",
   "size": 371352,
-  "status": "ok_unused",
-  "category": "food(전골 위 샤브 고기)"
+  "status": "used",
+  "category": "food(전골 위 샤브 고기)",
+  "used_on": [
+   "2026-12-17"
+  ]
  },
  "1716016049561.jpg": {
   "id": "1_dWD5ghhmVW4Xi77MrTiMgQ66F70pvF8",
@@ -2045,8 +2054,11 @@
   "id": "10y7qo0zncPJh5L5qVlYN42Yu-qwcyPaL",
   "uploaded": "2026-11-17",
   "size": 3763047,
-  "status": "ok_unused",
-  "category": "kitchen/ingredient(고사리)"
+  "status": "used",
+  "category": "kitchen/ingredient(고사리)",
+  "used_on": [
+   "2026-12-17"
+  ]
  },
  "20261115_170548.jpg": {
   "id": "1ahizxnG_Cy102SksGO-UojC5s1pkqSDL",
