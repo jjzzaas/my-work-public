@@ -46,7 +46,7 @@
   "id": "1q4xlvzJDOTi-MuJ850eVFffnwLBBP6Ud",
   "uploaded": "2026-11-11",
   "size": 3150183,
-  "status": "ok_unused",
+  "status": "used",
   "note": "사용 가능(점주 확인 2026-11-12) — 전국 택배 안내판, 택배 홍보용. 멘트 방향: '멀리 계셔도 두거리 맛 그대로, 전국 택배 됩니다', '집에서도 우신탕 한 그릇, 택배 문의 주세요'. 택배 메뉴·주문 방법은 안내판에 보이는 것만 쓰고 지어내지 않음"
  },
  "20261111_102608.jpg": {
@@ -187,7 +187,8 @@
   "id": "1ktlAvxCcCyczU0xdHJ4oX-cOltAFtLdd",
   "uploaded": "2026-11-11",
   "size": 1539758,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/tang(맑은 탕 뚝배기 2, 대파·대추, 불 위)"
  },
  "20261110_120344.jpg": {
   "id": "1pIldFCK3IQGJ8FsUWcyGecPeZSCXIYCT",
@@ -314,7 +315,9 @@
   "id": "1boC3qK962mERXDy-qck7B66_TXayb9W9",
   "uploaded": "2026-11-08",
   "size": 3285313,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "food/tang(맑은 국물 한 그릇 + 밥, 로고 접시)",
+  "note": "작은 그릇·포크 — 어린이 갈비탕인지 확인 안 됨, 메뉴명 쓰지 않음"
  },
  "20261108_120049.jpg": {
   "id": "1zc-C80-007E_6U9fsfFmIqjnbjk2p4MC",
@@ -371,7 +374,8 @@
   "id": "1voOl-oTEmvFmAa2lV61GJO61L43E_Yp0",
   "uploaded": "2026-11-08",
   "size": 3416630,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen/prep(샤브 고기 롤 + 부추·우동 사리 준비)"
  },
  "20261108_115702.jpg": {
   "id": "1VHc_MpqiRxFrFA_mlBk6m5Az8k8kN_IJ",
@@ -1802,8 +1806,9 @@
   "id": "11Ha9nSsxynMrn8GwfgBPE0NaN5724PTV",
   "uploaded": "2026-11-11",
   "size": 2245105,
-  "status": "ok_unused",
-  "category": "side/sauce(찜양념 통)"
+  "status": "excluded",
+  "category": "side/sauce(찜양념 통)",
+  "note": "초점 흐림 — 사용 안 함"
  },
  "20261111_184123.jpg": {
   "id": "15RjUZCPsU22B9vFrrW2iXUt7T2Gs6Zy4",
@@ -2157,7 +2162,7 @@
  "20261128_180618.jpg": {
   "id": "107_OIeyaB-fwGDS-38BYpJWnTRh2ZD4O",
   "uploaded": "2026-11-29",
-  "status": "ok_unused",
+  "status": "used",
   "category": "food(찜용 볶음밥 준비 — 위에 우동 그릇 일부)",
   "note": "점주: 밥+야채믹스+김가루=찜용 볶음밥, 계란 있으면 죽(2026-11-29). 드라이브에 같은 사진 중복 업로드 있음"
  },
