@@ -316,7 +316,7 @@
   "id": "1boC3qK962mERXDy-qck7B66_TXayb9W9",
   "uploaded": "2026-11-08",
   "size": 3285313,
-  "status": "ok_unused",
+  "status": "used",
   "category": "food/tang(맑은 국물 한 그릇 + 밥, 로고 접시)",
   "note": "작은 그릇·포크 — 어린이 갈비탕인지 확인 안 됨, 메뉴명 쓰지 않음"
  },
@@ -390,13 +390,14 @@
   "id": "1vQ5LcweZj1GqwdlDh5RH03d0fe1y38gN",
   "uploaded": "2026-11-08",
   "size": 3647970,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "20261108_115712 와 비슷"
  },
  "20261108_115556.jpg": {
   "id": "1NsUkZ-UjgXJ-IWNPZJUQbzPBc0LO_Ntu",
   "uploaded": "2026-11-08",
   "size": 3055752,
-  "status": "ok_unused",
+  "status": "used",
   "category": "equipment(압력 솥밥 김 가득, 흐릿)"
  },
  "20261108_115603.jpg": {
@@ -495,7 +496,8 @@
   "id": "1ttNyXFkDXx0s8OcAYhdOFjVecGBFkatF",
   "uploaded": "2026-11-08",
   "size": 3410277,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "kitchen(버섯 뚝배기 2 + 맑은 탕, 불 위)"
  },
  "20261108_115248.jpg": {
   "id": "10JTZdQhtj9d81Q1mboV5e43a84N_Voj5",
@@ -523,7 +525,9 @@
   "id": "1YSuiT3NKPAJQ39VAADDHHfCqwJn42si1",
   "uploaded": "2026-11-07",
   "size": 4595667,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "env/season(벚꽃 길, 봄)",
+  "note": "봄 시즌용 — 매장 근처인지 확인 안 됨, '매장 앞' 표현 금지"
  },
  "20261107_202941.jpg": {
   "id": "1zMzTXrQp_ngwITl0enMroZzDN1fiROy-",
@@ -587,7 +591,8 @@
   "id": "1vK6NMnHL4CuYvcoMRjild5UE-lxSPq2h",
   "uploaded": "2026-11-07",
   "size": 3830707,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "20261107_195935 와 비슷"
  },
  "20261107_195905.jpg": {
   "id": "1aL80VNfhwXOLw3RQzZD-OPRJ3hwuU4tj",
@@ -599,7 +604,8 @@
   "id": "1jVDgfC0f7Iiqv-AGYAIlrMct2QeSVYQr",
   "uploaded": "2026-11-07",
   "size": 3030497,
-  "status": "unreviewed"
+  "status": "pending",
+  "category": "store/exterior(매장 외관, 휴대폰 화면 캡처)"
  },
  "20261107_185849.jpg": {
   "id": "1thHDjaCxu7J_jtGLXteAVim-PrgBofWv",
@@ -702,7 +708,7 @@
   "id": "16tUBG9_YufTlxZMkGc2_EtF0GQIgVbrE",
   "uploaded": "2026-11-07",
   "size": 5041463,
-  "status": "ok_unused",
+  "status": "used",
   "category": "store/pos(POS 주문 화면, 바쁜 저녁)",
   "note": "점주 허용 2026-12-10 — 가리지 않음, \"찾아주셔서 감사\" 문구"
  },
