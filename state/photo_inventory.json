@@ -604,8 +604,9 @@
   "id": "1jVDgfC0f7Iiqv-AGYAIlrMct2QeSVYQr",
   "uploaded": "2026-11-07",
   "size": 3030497,
-  "status": "pending",
-  "category": "store/exterior(매장 외관, 휴대폰 화면 캡처)"
+  "status": "ok_unused",
+  "category": "store/exterior(매장 외관, 휴대폰 화면 캡처)",
+  "note": "점주 확인 2026-12-24 — 오산점 외관 맞음, 위아래 검은 부분(휴대폰 화면) 잘라서 사용"
  },
  "20261107_185849.jpg": {
   "id": "1thHDjaCxu7J_jtGLXteAVim-PrgBofWv",
