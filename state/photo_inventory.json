@@ -14,7 +14,7 @@
   "id": "1-iJRpY3YiBcmkpricRP0sg9BTuZtutb2",
   "uploaded": "2026-11-11",
   "size": 4407704,
-  "status": "ok_unused",
+  "status": "used",
   "note": "사용 가능(점주 확인 2026-11-12) — 우신탕 비법 다데기. 손님 상에 따로 나가는 양념이 아니라 1개월 숙성 후 우신탕에 들어감. 멘트 방향: '한 달 숙성한 비법 다데기', '우신탕 얼큰함의 비밀'. '직접 만든'·'곁들임/셀프 양념'으로 쓰지 않음"
  },
  "20261111_103417.jpg": {
@@ -324,7 +324,8 @@
   "id": "1zc-C80-007E_6U9fsfFmIqjnbjk2p4MC",
   "uploaded": "2026-11-08",
   "size": 3430422,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "20261108_120046 과 비슷"
  },
  "20261108_120053.jpg": {
   "id": "11_yS_S8fTyMbDSO4Ydi-FnFVtiXvmSPh",
@@ -503,13 +504,15 @@
   "id": "10JTZdQhtj9d81Q1mboV5e43a84N_Voj5",
   "uploaded": "2026-11-08",
   "size": 2908671,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "20261108_115250 과 비슷"
  },
  "20261108_115059.jpg": {
   "id": "1532IHVFAi6Clty-UMNIJZSeXkYF0S9f1",
   "uploaded": "2026-11-08",
   "size": 3466439,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "20261108_115056 과 비슷"
  },
  "20261108_115051.jpg": {
   "id": "1QCe_poX3RaApJX29mNau1z9azntoShiV",
@@ -604,7 +607,7 @@
   "id": "1jVDgfC0f7Iiqv-AGYAIlrMct2QeSVYQr",
   "uploaded": "2026-11-07",
   "size": 3030497,
-  "status": "ok_unused",
+  "status": "used",
   "category": "store/exterior(매장 외관, 휴대폰 화면 캡처)",
   "note": "점주 확인 2026-12-24 — 오산점 외관 맞음, 위아래 검은 부분(휴대폰 화면) 잘라서 사용"
  },
@@ -626,7 +629,8 @@
   "id": "1nJ6CuIJZ83Jwb-6Ko6bynge0XKr2CDHC",
   "uploaded": "2026-11-07",
   "size": 4177157,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "POS — 20261107_185849 와 비슷"
  },
  "20260629_114403.jpg": {
   "id": "1QBSXA1ZsHcEGlEzEhB94ZZLFEsj5sU0Z",
@@ -642,13 +646,15 @@
   "id": "12BOyyR9v1dVbVLl9k9IBuj03jagMMvO2",
   "uploaded": "2026-11-07",
   "size": 2989541,
-  "status": "unreviewed"
+  "status": "used",
+  "category": "food/tang(얼큰 2 + 맑은 1 뚝배기, 끓는 중)"
  },
  "20261107_184754.jpg": {
   "id": "188Ph1NXVzbJqtqZx0wYB2AGfeSmPLGq2",
   "uploaded": "2026-11-07",
   "size": 4114426,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "POS — 20261107_184453 과 비슷"
  },
  "20261107_184747.jpg": {
   "id": "1vhDvqkUMnF15fTyrA3ltRaVWjGr0FchB",
@@ -2102,7 +2108,7 @@
   "id": "1epBrURR6qfppoC73c6Qhiy7ZeaU9ux5F",
   "uploaded": "2026-11-17",
   "size": 3143622,
-  "status": "ok_unused",
+  "status": "used",
   "category": "kitchen/ingredient(고사리)"
  },
  "20261115_170556.jpg": {
