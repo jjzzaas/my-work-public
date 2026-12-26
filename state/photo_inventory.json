@@ -22,7 +22,8 @@
   "uploaded": "2026-11-11",
   "size": 2748790,
   "status": "dup",
-  "category": "kitchen/prep(버섯 뚝배기 클로즈업)"
+  "category": "kitchen/prep(버섯 뚝배기 클로즈업)",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261111_103918.jpg": {
   "id": "1Ufj1BnbYxj0X1Pz9qFobuRa3YMWUYo0p",
@@ -135,7 +136,8 @@
   "size": 2631597,
   "status": "dup",
   "category": "side(백김치)",
-  "note": "20261111_102156 와 거의 같음"
+  "note": "20261111_102156 와 거의 같음",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261111_102220.jpg": {
   "id": "1ArcxaiqyOsSwSFzfaRP9S14-qZHx6D_M",
@@ -181,7 +183,8 @@
   "size": 1246955,
   "status": "excluded",
   "category": "POS 화면",
-  "note": "사용 안 함 — 주문·매출 화면(영업 정보)"
+  "note": "사용 안 함 — 주문·매출 화면(영업 정보)",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261110_120612.jpg": {
   "id": "1ktlAvxCcCyczU0xdHJ4oX-cOltAFtLdd",
@@ -253,7 +256,8 @@
   "uploaded": "2026-11-08",
   "size": 2654236,
   "status": "dup",
-  "note": "20261108_184753 과 비슷"
+  "note": "20261108_184753 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_182419.jpg": {
   "id": "1aloYAPOZuEU4m-6rNw4xpHJU8ZtuTeAj",
@@ -325,7 +329,8 @@
   "uploaded": "2026-11-08",
   "size": 3430422,
   "status": "dup",
-  "note": "20261108_120046 과 비슷"
+  "note": "20261108_120046 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_120053.jpg": {
   "id": "11_yS_S8fTyMbDSO4Ydi-FnFVtiXvmSPh",
@@ -352,7 +357,8 @@
   "uploaded": "2026-11-08",
   "size": 3601580,
   "status": "dup",
-  "note": "20261108_115903 과 비슷"
+  "note": "20261108_115903 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_115423.jpg": {
   "id": "1yaL1QYU60Ut10tSidsjaZeCl8gXxrIXJ",
@@ -385,14 +391,16 @@
   "uploaded": "2026-11-08",
   "size": 3107295,
   "status": "dup",
-  "note": "20261108_115712 와 비슷"
+  "note": "20261108_115712 와 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_115716.jpg": {
   "id": "1vQ5LcweZj1GqwdlDh5RH03d0fe1y38gN",
   "uploaded": "2026-11-08",
   "size": 3647970,
   "status": "dup",
-  "note": "20261108_115712 와 비슷"
+  "note": "20261108_115712 와 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_115556.jpg": {
   "id": "1NsUkZ-UjgXJ-IWNPZJUQbzPBc0LO_Ntu",
@@ -416,7 +424,8 @@
   "uploaded": "2026-11-08",
   "size": 3125246,
   "status": "dup",
-  "note": "20261108_115556 과 비슷"
+  "note": "20261108_115556 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_115700.jpg": {
   "id": "1olEGEUsicvh4pLjd_Dqtlr_f9Qco0nQO",
@@ -506,14 +515,16 @@
   "uploaded": "2026-11-08",
   "size": 2908671,
   "status": "dup",
-  "note": "20261108_115250 과 비슷"
+  "note": "20261108_115250 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_115059.jpg": {
   "id": "1532IHVFAi6Clty-UMNIJZSeXkYF0S9f1",
   "uploaded": "2026-11-08",
   "size": 3466439,
   "status": "dup",
-  "note": "20261108_115056 과 비슷"
+  "note": "20261108_115056 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261108_115051.jpg": {
   "id": "1QCe_poX3RaApJX29mNau1z9azntoShiV",
@@ -549,7 +560,8 @@
   "size": 2968915,
   "status": "dup",
   "category": "kitchen/prep(버섯 담은 뚝배기 줄줄이)",
-  "note": "20261108_184753 과 비슷"
+  "note": "20261108_184753 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261107_195935.jpg": {
   "id": "1j-t8aCiTDzmruEygXOhNGALcpyVD0maA",
@@ -596,7 +608,8 @@
   "uploaded": "2026-11-07",
   "size": 3830707,
   "status": "dup",
-  "note": "20261107_195935 와 비슷"
+  "note": "20261107_195935 와 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261107_195905.jpg": {
   "id": "1aL80VNfhwXOLw3RQzZD-OPRJ3hwuU4tj",
@@ -631,7 +644,8 @@
   "uploaded": "2026-11-07",
   "size": 4177157,
   "status": "dup",
-  "note": "POS — 20261107_185849 와 비슷"
+  "note": "POS — 20261107_185849 와 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20260629_114403.jpg": {
   "id": "1QBSXA1ZsHcEGlEzEhB94ZZLFEsj5sU0Z",
@@ -655,7 +669,8 @@
   "uploaded": "2026-11-07",
   "size": 4114426,
   "status": "dup",
-  "note": "POS — 20261107_184453 과 비슷"
+  "note": "POS — 20261107_184453 과 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261107_184747.jpg": {
   "id": "1vhDvqkUMnF15fTyrA3ltRaVWjGr0FchB",
@@ -679,7 +694,8 @@
   "uploaded": "2026-11-07",
   "size": 2425995,
   "status": "dup",
-  "note": "POS 비슷"
+  "note": "POS 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261107_181633.jpg": {
   "id": "1n6f59_2HsDIumdX7gWHcRZ4uzbArZFmd",
@@ -726,7 +742,8 @@
   "uploaded": "2026-11-07",
   "size": 4035629,
   "status": "dup",
-  "note": "POS 비슷"
+  "note": "POS 비슷",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261107_175927.jpg": {
   "id": "1B13GrHRLaF1GLSi98ocoi-_91vNwbB4Z",
@@ -1089,7 +1106,8 @@
   "size": 2565452,
   "status": "skip",
   "category": "ai_image(전국 택배 홍보 이미지 — AI 생성)",
-  "note": "AI 생성 이미지 → 사용 금지"
+  "note": "AI 생성 이미지 → 사용 금지",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20251128_145346.jpg": {
   "id": "1DiJK517aW-R8WkDj1wPAEuBjCKJ-LiQP",
@@ -1275,7 +1293,8 @@
   "uploaded": "2026-11-06",
   "size": 2094801,
   "status": "skip",
-  "category": "food/galbitang(맑은 탕+솥밥, 흐림)"
+  "category": "food/galbitang(맑은 탕+솥밥, 흐림)",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261106_121110.jpg": {
   "id": "1r1OHmkmvKb7vtcXkfeQCLCbqSNKAhs-l",
@@ -1357,7 +1376,8 @@
   "uploaded": "2026-11-06",
   "size": 2229744,
   "status": "skip",
-  "category": "food/jeongol(흔들림)"
+  "category": "food/jeongol(흔들림)",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261106_115602.jpg": {
   "id": "101G_nLUy6jAog2_aqhyiULEGXPSXBzJW",
@@ -1381,7 +1401,8 @@
   "uploaded": "2026-11-06",
   "size": 2839327,
   "status": "dup",
-  "category": "food/jeongol(전골 끓이기 전, 115548과 거의 같음)"
+  "category": "food/jeongol(전골 끓이기 전, 115548과 거의 같음)",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261106_115553.jpg": {
   "id": "1-CBg1DbIT7KpHyBoeO26kHLHDZIL6pev",
@@ -1400,7 +1421,8 @@
   "uploaded": "2026-11-06",
   "size": 1473157,
   "status": "skip",
-  "category": "low_quality(흐린 전골 준비)"
+  "category": "low_quality(흐린 전골 준비)",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261106_115551.jpg": {
   "id": "128PfjuW94CkonX8AJPSjOcgwrqpQyw-u",
@@ -1845,7 +1867,8 @@
   "size": 2245105,
   "status": "excluded",
   "category": "side/sauce(찜양념 통)",
-  "note": "초점 흐림 — 사용 안 함"
+  "note": "초점 흐림 — 사용 안 함",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261111_184123.jpg": {
   "id": "15RjUZCPsU22B9vFrrW2iXUt7T2Gs6Zy4",
@@ -2134,7 +2157,8 @@
   "uploaded": "2026-11-17",
   "size": 3130972,
   "status": "excluded",
-  "category": "kitchen/ingredient(고사리) — 흐림, 쓰지 말 것"
+  "category": "kitchen/ingredient(고사리) — 흐림, 쓰지 말 것",
+  "discard": "점주 요청 2026-12-26 — 폐기 대상(드라이브에서 직접 삭제 필요, 커넥터 권한 없음)"
  },
  "20261120_114118.jpg": {
   "id": "1EQAPJ2cfWMsqMlANjyf6dSVrTlEF9o6y",
