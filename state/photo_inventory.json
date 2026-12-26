@@ -415,7 +415,8 @@
   "id": "1qfL32FrUk3nlSCKEC6LWlnyGIBx_606s",
   "uploaded": "2026-11-08",
   "size": 3125246,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "20261108_115556 과 비슷"
  },
  "20261108_115700.jpg": {
   "id": "1olEGEUsicvh4pLjd_Dqtlr_f9Qco0nQO",
@@ -677,7 +678,8 @@
   "id": "1YauENGGsmX-pvweYOdvW0H4YkaDRo9so",
   "uploaded": "2026-11-07",
   "size": 2425995,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "POS 비슷"
  },
  "20261107_181633.jpg": {
   "id": "1n6f59_2HsDIumdX7gWHcRZ4uzbArZFmd",
@@ -723,7 +725,8 @@
   "id": "1ieiP09UOhj_5Uo182VsqBYTLo5a2LeZ6",
   "uploaded": "2026-11-07",
   "size": 4035629,
-  "status": "unreviewed"
+  "status": "dup",
+  "note": "POS 비슷"
  },
  "20261107_175927.jpg": {
   "id": "1B13GrHRLaF1GLSi98ocoi-_91vNwbB4Z",
@@ -741,7 +744,11 @@
   "id": "17h6kiXbSnSauCtDxO1CVtQYTREU14R2S",
   "uploaded": "2026-11-07",
   "size": 2874291,
-  "status": "unreviewed"
+  "status": "used",
+  "used_on": [
+   "2026-12-26"
+  ],
+  "category": "food/jeongol(갈비·고기 듬뿍 냄비, 두부·버섯·대추)"
  },
  "20261107_175952.jpg": {
   "id": "1ujTLtx_dMmAlFn0WJxEcQJfLLutUeiMy",
@@ -775,7 +782,11 @@
   "id": "1nv_wammPIErdJs-3FH6GUpx6RW54qrEP",
   "uploaded": "2026-11-07",
   "size": 2366006,
-  "status": "unreviewed"
+  "status": "used",
+  "used_on": [
+   "2026-12-26"
+  ],
+  "category": "food/jeongol(전골 끓이기 전: 갈비·두부·버섯·양파·대파·목이)"
  },
  "20261107_175251.jpg": {
   "id": "1t7SnJmynutKz0-JjNySjo4KCc9vMe31N",
@@ -807,7 +818,9 @@
   "id": "1Oj8GWC9HJvqVejYbSzLTOxCo6Lryd2Yq",
   "uploaded": "2026-11-07",
   "size": 3461488,
-  "status": "unreviewed"
+  "status": "ok_unused",
+  "category": "store/interior(우신탕 이야기 벽 액자 + 테이블)",
+  "note": "가운데 '소주 10병' 배너(술 권하는 문구) — 위쪽 액자만 확대하거나 배너 가리고 사용"
  },
  "20261107_172954.jpg": {
   "id": "1tHqvdijhfpU6S7B5YXHnF4KuQMhqPM0y",
@@ -843,7 +856,11 @@
   "id": "1gYWuUlpxx4bWrjY2lovXNrV4D4iVB_gA",
   "uploaded": "2026-11-07",
   "size": 3132586,
-  "status": "unreviewed"
+  "status": "used",
+  "used_on": [
+   "2026-12-26"
+  ],
+  "category": "food(특전골 마무리 죽 준비: 밥·계란·대파·김가루)"
  },
  "20261107_172709.jpg": {
   "id": "17_0qvGtRv-xd25xFhX7dquwOk0SrxVoZ",
@@ -1061,7 +1078,8 @@
   "note": "사용 가능 — 매장 밤 외관. 자유롭게, 감성적으로(\"불 켜진 두거리\")",
   "used_on": [
    "2026-11-12",
-   "2026-11-22"
+   "2026-11-22",
+   "2026-12-26"
   ],
   "category": "env(매장 밤 외관)"
  },
