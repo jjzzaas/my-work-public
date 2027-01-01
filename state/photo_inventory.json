@@ -498,14 +498,20 @@
   "uploaded": "2026-11-08",
   "size": 2830611,
   "status": "used",
-  "category": "food/jeongol(전골 한 냄비: 고기·두부·버섯·대파·다데기, 끓이기 전)"
+  "category": "food/jeongol(전골 한 냄비: 고기·두부·버섯·대파·다데기, 끓이기 전)",
+  "used_on": [
+   "2027-01-01"
+  ]
  },
  "20261108_115110.jpg": {
   "id": "1g6Qf33SOTiz0euNpJggUrbR_u5iVaqJO",
   "uploaded": "2026-11-08",
   "size": 3227201,
   "status": "used",
-  "category": "equipment(1인 압력 솥밥 기계 4대, 김)"
+  "category": "equipment(1인 압력 솥밥 기계 4대, 김)",
+  "used_on": [
+   "2027-01-01"
+  ]
  },
  "20261108_115056.jpg": {
   "id": "1ttNyXFkDXx0s8OcAYhdOFjVecGBFkatF",
@@ -839,9 +845,12 @@
   "id": "1Oj8GWC9HJvqVejYbSzLTOxCo6Lryd2Yq",
   "uploaded": "2026-11-07",
   "size": 3461488,
-  "status": "ok_unused",
+  "status": "used",
   "category": "store/interior(우신탕 이야기 벽 액자 + 테이블)",
-  "note": "가운데 '소주 10병' 배너(술 권하는 문구) — 위쪽 액자만 확대하거나 배너 가리고 사용"
+  "note": "가운데 '소주 10병' 배너(술 권하는 문구) — 위쪽 액자만 확대하거나 배너 가리고 사용",
+  "used_on": [
+   "2027-01-01"
+  ]
  },
  "20261107_172954.jpg": {
   "id": "1tHqvdijhfpU6S7B5YXHnF4KuQMhqPM0y",
@@ -1478,7 +1487,10 @@
   "uploaded": "2026-11-06",
   "size": 1589731,
   "status": "used",
-  "category": "side(김치 반찬 클로즈업, 로고 접시)"
+  "category": "side(김치 반찬 클로즈업, 로고 접시)",
+  "used_on": [
+   "2027-01-01"
+  ]
  },
  "20261106_114310.jpg": {
   "id": "1xieD0GQVTmZsI2vQyRkFJ7IIOHBrymAF",
