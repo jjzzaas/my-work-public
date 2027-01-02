@@ -130,7 +130,10 @@
   "size": 2628292,
   "status": "used",
   "category": "side(백김치)",
-  "note": "백김치(중국산 완제품, 매장 숙성) — 완제품이라 당근 채가 있을 수 있음(점주 2026-11-20), 사용 가능. \"직접 담근\" 표현 금지"
+  "note": "백김치(중국산 완제품, 매장 숙성) — 완제품이라 당근 채가 있을 수 있음(점주 2026-11-20), 사용 가능. \"직접 담근\" 표현 금지",
+  "used_on": [
+   "2027-01-02"
+  ]
  },
  "20261111_102149.jpg": {
   "id": "15Wdex-6phq5bOjOpwQovQ1mN7519QIrX",
@@ -298,7 +301,10 @@
   "uploaded": "2026-11-08",
   "size": 1227646,
   "status": "used",
-  "category": "food/tang(얼큰 뚝배기 2, 김 오름)"
+  "category": "food/tang(얼큰 뚝배기 2, 김 오름)",
+  "used_on": [
+   "2027-01-02"
+  ]
  },
  "20261108_182415.jpg": {
   "id": "1E_7iBcOSKFaC6NgzARFC5TlPar4yR-oG",
@@ -1336,7 +1342,10 @@
   "uploaded": "2026-11-06",
   "size": 3785426,
   "status": "used",
-  "category": "food/jjim(매운 찜 전체, 팬)"
+  "category": "food/jjim(매운 찜 전체, 팬)",
+  "used_on": [
+   "2027-01-02"
+  ]
  },
  "20261106_121117.jpg": {
   "id": "1B9gOSOg-4Fv6Xtqyq3ZlB5Aq2kSk63vs",
@@ -2175,7 +2184,10 @@
   "uploaded": "2026-11-17",
   "size": 3143622,
   "status": "used",
-  "category": "kitchen/ingredient(고사리)"
+  "category": "kitchen/ingredient(고사리)",
+  "used_on": [
+   "2027-01-02"
+  ]
  },
  "20261115_170556.jpg": {
   "id": "1YID7BRQSxk3paDHjTo-jAjI7dHi34RWB",
